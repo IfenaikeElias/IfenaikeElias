@@ -20,7 +20,7 @@ I am a 5th-year **Engineering Student** 🎓,  **Software Engineer** and 2x Prod
    - Proficient in **Go**, **Python**,  and **C**. Currently trying to get familiar with **C++**
    - Strong understanding of **Data Structures and algorithms**, **Linux** and **Operating Systems**
    - Databases and ORM: Experienced in **MySQL** (schema design, querying, and data wrangling), **Redis**, **MongoDB**, **SQLAlchemy**
-   - Containerisation and Orchestration with **Docker**, **Prefect** (Currently learning **Kubernetes**
+   - Containerisation and Orchestration with **Docker**, **Prefect** (Currently learning **Kubernetes**)
 
 ###  **Let’s Connect!**
    🌐 [LinkedIn](https://www.linkedin.com/in/elias-ifenaike-077369270/) 📥 [Email](elias.ifenaike@gmail.com)
