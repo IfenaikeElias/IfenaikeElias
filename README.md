@@ -10,19 +10,17 @@
 
 ## **🚀 About Me**: 
 
-Elias is a 4th-year **Engineering Student** 🎓 and **Software Engineer** and incoming Production Engineering Intern at Meta with industry experience in building data-driven applications.
-- Passionate about building adaptive systems, ranging from distributed to scalable and Machine learning solutions that tackle real-world challenges.
-- Dedicated and continuous learner who excels at teamwork, collaborating effectively with others to solve complex problems.
-- Actively seeking opportunities to grow and broaden his expertise, including Internships and opportunities to contribute to impactful projects. 
+I am a 5th-year **Engineering Student** 🎓,  **Software Engineer** and 2x Production Engineering Intern at Meta with industry experience in building data-driven applications.
+- I am assionate about building systems, ranging from distributed systems to backend solutions that tackle real-world engineering challenges.
+- I am interested in Open source and I enjoy deep diving asnd studying systems and subjects like Operating Systems, DataBases, Queues, Container technologies etc.
+- I am dedicated and continuous learner who excels at teamwork, collaborating effectively with others to solve complex problems.
+- I enjoy working in teams and I am actively seeking opportunities to grow and broaden his expertise, including Internships and opportunities to contribute to impactful projects. 
 
 ## **Core Skills and Technologies**: 
-   - Proficient in **Go**, **Python**, **C**, **C++**, **kotlin** and **Bash Scripting**
-   - Familiars: **HTML**, **CSS** and **Javascript**
+   - Proficient in **Go**, **Python**,  and **C**. Currently trying to get familiar with **C++**
    - Strong understanding of **Data Structures and algorithms**, **Linux** and **Operating Systems**
-   - Databases and ORM: Experienced in **PostgreSQL** (schema design, querying, and data wrangling), **MongoDB**, **SQLAlchemy**
-   - Containerisation and Orchestration with **Docker**, **Prefect**, and **MLFlow**.
-   - Cloud Technologies: **AWS** (MLStudio, SageMaker, Bedrock, S3, EC2) and **GCP**.
-   - **Effective communication**, **Team player**, and **Strong problem-solving capabilities**.
+   - Databases and ORM: Experienced in **MySQL** (schema design, querying, and data wrangling), **Redis**, **MongoDB**, **SQLAlchemy**
+   - Containerisation and Orchestration with **Docker**, **Prefect** (Currently learning **Kubernetes**
 
 ###  **Let’s Connect!**
    🌐 [LinkedIn](https://www.linkedin.com/in/elias-ifenaike-077369270/) 📥 [Email](elias.ifenaike@gmail.com)
