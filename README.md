@@ -12,7 +12,7 @@
 
 I am a 5th-year **Engineering Student** 🎓,  **Software Engineer** and 2x Production Engineering Intern at Meta with industry experience in building data-driven applications.
 - I am passionate about building systems, ranging from distributed systems to backend solutions that tackle real-world engineering challenges.
-- I am interested in Open source and I enjoy deep diving asnd studying systems and subjects like Operating Systems, DataBases, Queues, Container technologies etc.
+- I am interested in Open source and I enjoy deep diving asnd studying systems and subjects like Operating Systems, Databases, Queues, Container technologies etc.
 - I am a dedicated and continuous learner who excels at teamwork, collaborating effectively with others to solve complex problems.
 - I am actively seeking opportunities to grow and broaden my expertise, including Internships and opportunities to contribute to impactful projects. 
 
