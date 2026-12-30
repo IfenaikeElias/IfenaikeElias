@@ -10,7 +10,7 @@
 
 ## **🚀 About Me**: 
 
-I am a 5th-year **Engineering Student** 🎓,  **Software Engineer** and **2x Production Engineering Intern at Meta** with industry experience in designing backend infrastructure, control planes, orchestration and reliabilty solutions.
+I am a 5th-year **Engineering Student** 🎓,  **Software Engineer** and **2x Production Engineering Intern at Meta (Facebook)** with industry experience in designing backend infrastructure, control planes, orchestration and reliabilty solutions.
 - I am passionate about building systems, ranging from distributed systems to backend solutions that tackle real-world engineering challenges.
 - I am interested in Open source and I enjoy deep diving asnd studying systems and subjects like Operating Systems, Databases, Queues, Container technologies etc.
 - I am a dedicated and continuous learner who excels at teamwork, collaborating effectively with others to solve complex problems.
